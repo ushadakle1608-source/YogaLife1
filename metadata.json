@@ -1,0 +1,6 @@
+{
+  "name": "Yoga Life",
+  "description": "Calming multilingual yoga guide in Marathi, Hindi, and English featuring 10 classic yoga poses, instructions, benefits, and practice timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
